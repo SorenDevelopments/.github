@@ -98,7 +98,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sorendevelopments&style=for-the-badge&color=3B82F6&label=PROFILE+VIEWS" />
+  <b></b>
 </p>
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./icon.png" width="200" alt="SorenDevelopment Logo" />
+<img src="./icon.png" width="200" alt="logo" />
 
 
 **Building modern software & Apps and solutions**
@@ -72,7 +72,7 @@
   <a href="https://github.com/sorendevelopments" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://sorendevelopments.github.io" target="_blank">
+  <a href="https://sorendev.ir" target="_blank">
     <img src="https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=3B82F6" />
   </a>
   <a href="https://discord.gg/" target="_blank">
@@ -84,7 +84,7 @@
   <a href="https://youtube.com/@SorenDevelopment_ir" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
-  <a href="https://sorendev.ir/donate" target="_blank">
+  <a href="https://daramet.com/nyxonis" target="_blank">
     <img src="https://img.shields.io/badge/Donate-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" />
   </a>
   <a href="mailto:support@sorendev.ir" target="_blank">
